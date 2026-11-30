@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>BARREL RUN</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div class="hud-item">PONTOS: <span id="score">0</span></div>
+      <div class="hud-item">RECORDE: <span id="highscore">0</span></div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <div class="panel">
+        <h1>BARREL RUN</h1>
+        <p>Pressione <strong>Espaço</strong>, <strong>↑</strong> ou toque na tela para pular.</p>
+        <button id="start-btn">JOGAR</button>
+      </div>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <div class="panel">
+        <h2>GAME OVER</h2>
+        <p>Pontuação: <strong id="final-score">0</strong></p>
+        <p>Recorde: <strong id="final-highscore">0</strong></p>
+        <button id="restart-btn">Jogar novamente</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
